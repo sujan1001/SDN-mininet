@@ -77,7 +77,7 @@ sudo mn --controller=remote,ip=127.0.0.1,port=6633 --topo=single,3
 
 ---
 
-## 🧪 Test Scenarios
+##  Test Scenarios
 
 ###  Scenario 1: Normal Connectivity
 

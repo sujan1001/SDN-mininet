@@ -107,12 +107,14 @@ h2 iperf -c h1
 
 ##  Proof of Execution
 
-(Add screenshots in /screenshots folder)
 
 * ping results
+  <img width="1214" height="768" alt="image" src="https://github.com/user-attachments/assets/b27bf812-cd0c-4f40-bc5b-4915f5f45579" />
+  <img width="1214" height="768" alt="image" src="https://github.com/user-attachments/assets/828f3c23-e033-447f-84ff-3a8301b07a49" />
+
 * iperf output
-* controller logs
-* flow table (`ovs-ofctl dump-flows s1`)
+  <img width="1214" height="768" alt="image" src="https://github.com/user-attachments/assets/22627b90-2885-4b80-ac17-10473eed8ef2" />
+  <img width="1214" height="768" alt="image" src="https://github.com/user-attachments/assets/a4c25e89-ec61-49fa-a32b-fe5f0449035b" />
 
 ---
 
